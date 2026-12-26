@@ -2,7 +2,7 @@
      width="1200" height="360" viewBox="0 0 1200 360"
      role="img" aria-labelledby="title desc">
   <title id="title">光影集 Video Gallery — 代码渲染的短视频作品展</title>
-  <desc id="desc">深色影院风标题：光影集，副标题不可能的空间，再到艾尔登法环；右侧是一条胶片，6 格画面代表早期作品。</desc>
+  <desc id="desc">深色影院风标题：光影集，副标题从国庆巡礼到 Transformer，再到艾尔登法环；右侧是一条胶片，6 格画面代表 6 部短视频。</desc>
 
   <defs>
     <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
@@ -25,18 +25,18 @@
   <g id="title-block" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
     <text x="56" y="62" font-size="19" letter-spacing="3" fill="#e8b04b">VIDEO COLLECTION · 代码渲染的短视频作品展</text>
     <text x="56" y="128" font-size="62" font-weight="700" fill="#f0ead9">光影集</text>
-    <text x="56" y="168" font-size="23" fill="#e8ecf4">VIDEO GALLERY — 不可能的空间</text>
-    <text x="56" y="204" font-size="19" fill="#a49eb0">无尽阶梯、三重引力与镜中人，三支 Blender 拆解短片。</text>
+    <text x="56" y="168" font-size="23" fill="#e8ecf4">VIDEO GALLERY — 从国庆巡礼到 Transformer</text>
+    <text x="56" y="204" font-size="19" fill="#a49eb0">再到艾尔登法环的神话：逐帧渲染，AI 配图，灯箱播放。</text>
     <g id="chips" font-size="18" fill="#e8ecf4" text-anchor="middle">
-      <g><rect x="56" y="238" width="126" height="36" rx="18" fill="#16161f" stroke="#3a3644" stroke-width="1.5"/><text x="119" y="262">9 部短视频</text></g>
+      <g><rect x="56" y="238" width="126" height="36" rx="18" fill="#16161f" stroke="#3a3644" stroke-width="1.5"/><text x="119" y="262">6 部短视频</text></g>
       <g><rect x="194" y="238" width="150" height="36" rx="18" fill="#16161f" stroke="#3a3644" stroke-width="1.5"/><text x="269" y="262">Remotion × 4</text></g>
       <g><rect x="356" y="238" width="196" height="36" rx="18" fill="#16161f" stroke="#3a3644" stroke-width="1.5"/><text x="454" y="262">Motion Canvas × 2</text></g>
-      <g><rect x="564" y="238" width="140" height="36" rx="18" fill="#16161f" stroke="#3a3644" stroke-width="1.5"/><text x="634" y="262">Blender × 3</text></g>
+      <g><rect x="564" y="238" width="140" height="36" rx="18" fill="#16161f" stroke="#3a3644" stroke-width="1.5"/><text x="634" y="262">灯箱 + 全屏</text></g>
     </g>
   </g>
 
   <g id="film" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
-    <text x="800" y="34" font-size="18" fill="#a49eb0">光影集 · 9 部作品</text>
+    <text x="800" y="34" font-size="18" fill="#a49eb0">6 格胶片 · 6 部作品</text>
     <g id="strip">
       <rect x="800" y="48" width="344" height="272" rx="14" fill="#16161f" stroke="#26262f" stroke-width="1.5"/>
       <g fill="#0b0b10">

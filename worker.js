@@ -10,6 +10,10 @@ export default {
       return new Response('Not found', { status: 404 });
     }
     url.pathname = '/' + url.pathname.slice(BASE.length);
+    if (/^\/(?:videos\/escher-(?:ascent|gravities|witness)\.mp4|posters\/escher-(?:ascent|gravities|witness)\.jpg)$/.test(url.pathname)) {
+      url.hostname = 'escher.xiaosang.cc';
+      return Response.redirect(url, 308);
+    }
     let response = await env.ASSETS.fetch(new Request(url, request));
     const location = response.headers.get('location');
     if (location) {
