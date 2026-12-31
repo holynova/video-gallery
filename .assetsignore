@@ -12,3 +12,5 @@ README.en.md
 worker.js
 .env*
 .DS_Store
+
+.git
